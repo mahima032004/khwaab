@@ -74,8 +74,6 @@ let after = null;
 function askName(then) { if (me) return then(); after = then; $('#who').showModal(); }
 function gotName(name) { me = { id: uid() + uid(), name, sent: false }; ls.set('kh-me', me); sendName(); $('#who').close(); after?.(); after = null; }
 $('#whoForm').addEventListener('submit', e => { e.preventDefault(); const v = $('#whoIn').value.trim(); v ? gotName(v) : $('#whoIn').focus(); });
-$('#whoSkip').onclick = () => gotName('');
-$('#whoP').onclick = () => $('#who').close();
 $('#by').textContent = CONFIG.madeBy;
 if (CONFIG.contact) { $('#ask').hidden = false; $('#contact').textContent = CONFIG.contact; }
 sendName();

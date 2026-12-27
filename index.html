@@ -208,7 +208,7 @@ dialog{border:0;border-radius:12px;padding:22px;max-width:min(720px,calc(100% - 
 
 <section class="doc" id="privacy" hidden><div class="wrap">
   <h2>Privacy policy</h2><p>Last updated 28 December 2026</p>
-  <h3>What is collected</h3><p>When you make your first board, the site asks for your name. If you type one, your name, the date and time, and a random visitor number are saved in a private Google Sheet. If you skip it, only the date and time and the random number are saved, so the visit can be counted.</p>
+  <h3>What is collected</h3><p>When you make your first board, the site asks for your name. Your name, the date and time, and a random visitor number are saved in a private Google Sheet.</p>
   <h3>Why</h3><p>To know how many people used the site, and to put your name on your board. It is not sold, shared or used for ads. Google stores the sheet, so Google's own privacy policy applies to it too.</p>
   <h3>What stays on your device</h3><p>Your goals, your words, the photos you add and the boards you make are saved only in this browser. They are never uploaded. If you clear your browser data they are gone, so download the boards you want to keep.</p>
   <h3>Cookies and hosting</h3><p>There are no ads, trackers or tracking cookies. The company hosting this site may keep short technical logs, such as IP address and visit time, to keep it secure.</p>
@@ -225,15 +225,17 @@ dialog{border:0;border-radius:12px;padding:22px;max-width:min(720px,calc(100% - 
 </div></section>
 
 <footer id="foot"><div class="wrap">
-  <p>Made by <span id="by"></span>. If you made a board you like, send it to me on LinkedIn, I'd love to see it.</p>  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+  <p>Made by <span id="by"></span>. If you made a board you like, send it to me on LinkedIn, I'd love to see it.</p>
   <a href="https://www.linkedin.com/in/mahima-yadav-7803a6290/" target="_blank" rel="noopener">LinkedIn</a>
   <a href="https://github.com/mahima032004" target="_blank" rel="noopener">GitHub</a>
   <a href="mailto:mahimayadav6627@gmail.com">Email</a>
   <a href="#privacy">Privacy policy</a>
   <a href="#terms">Terms and conditions</a>
-</div></footer><div id="toast" role="status" hidden></div>
+</div></footer>
+<div id="toast" role="status" hidden></div>
 <dialog id="who"><form id="whoForm"><h2>What's your name?</h2><p>It goes on your board.</p>
 <input class="fld" id="whoIn" name="given-name" maxlength="40" autocomplete="given-name" placeholder="Your name" aria-label="Your name"><div class="row"><button class="btn">Make my board</button></div>
+</form></dialog>
 <dialog id="dlg"><b>Your board is ready</b><div>Press and hold the picture, or right click it, to save.</div><img alt="Your finished vision board"><button class="btn" id="dlgX">Close</button></dialog>
 
 <script src="config.js"></script>
